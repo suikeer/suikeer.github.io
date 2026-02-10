@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Pages on suikeer的博客</title>
+        <link>http://localhost:1313/page/</link>
+        <description>Recent content in Pages on suikeer的博客</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Tue, 10 Feb 2026 22:00:00 +0800</lastBuildDate><atom:link href="http://localhost:1313/page/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>关于我</title>
+            <link>http://localhost:1313/page/about/</link>
+            <pubDate>Tue, 10 Feb 2026 22:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/page/about/</guid>
+            <description>&lt;h1 id=&#34;关于我&#34;&gt;&lt;a href=&#34;#%e5%85%b3%e4%ba%8e%e6%88%91&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;关于我&#xA;&lt;/h1&gt;&lt;p&gt;你好！欢迎来到我的个人博客。&lt;/p&gt;&#xA;&lt;h2 id=&#34;简介&#34;&gt;&lt;a href=&#34;#%e7%ae%80%e4%bb%8b&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;简介&#xA;&lt;/h2&gt;&lt;p&gt;这里是关于我的简介。你可以编辑 &lt;code&gt;content/page/about/index.md&lt;/code&gt; 文件来修改此页面。&lt;/p&gt;&#xA;&lt;h2 id=&#34;技能&#34;&gt;&lt;a href=&#34;#%e6%8a%80%e8%83%bd&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;技能&#xA;&lt;/h2&gt;&lt;ul&gt;&#xA;&lt;li&gt;前端开发&lt;/li&gt;&#xA;&lt;li&gt;后端开发&lt;/li&gt;&#xA;&lt;li&gt;静态网站搭建&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;联系方式&#34;&gt;&lt;a href=&#34;#%e8%81%94%e7%b3%bb%e6%96%b9%e5%bc%8f&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;联系方式&#xA;&lt;/h2&gt;&lt;p&gt;如有任何问题或建议，欢迎通过以下方式联系我：&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Email: &lt;a class=&#34;link&#34; href=&#34;mailto:your.email@example.com&#34; &gt;your.email@example.com&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;GitHub: &lt;a class=&#34;link&#34; href=&#34;https://github.com/yourusername&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;    &gt;https://github.com/yourusername&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;em&gt;更新于 2026年2月&lt;/em&gt;&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>归档</title>
+            <link>http://localhost:1313/page/archives/</link>
+            <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
+            <guid>http://localhost:1313/page/archives/</guid>
+            <description></description>
+        </item><item>
+            <title>搜索</title>
+            <link>http://localhost:1313/page/search/</link>
+            <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+            <guid>http://localhost:1313/page/search/</guid>
+            <description></description>
+        </item></channel>
+</rss>
